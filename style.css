@@ -18,6 +18,9 @@
   --language-light: #ece3f7;
   --english: #12898c;
   --english-light: #d5f0f0;
+  --hanzi-light: #f6ead2;
+  --science-light: #e3f1d4;
+  --social-light: #f8dde7;
   --sunny: #ffd23f;
   --grass: #8fcf6a;
   --grass-deep: #6fb551;
@@ -107,12 +110,17 @@ code, .addr { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-
 .module.math .head img { background: var(--math-light); }
 .module.language .head img { background: var(--language-light); }
 .module.english .head img { background: var(--english-light); }
-.module.english { grid-column: 1 / -1; }
+.module.hanzi .head img { background: var(--hanzi-light); }
+.module.science .head img { background: var(--science-light); }
+.module.social .head img { background: var(--social-light); }
 .module.zhuyin h2 { color: #b8432e; }
 .module.story h2 { color: #2f6e50; }
 .module.math h2 { color: #2c5f9e; }
 .module.language h2 { color: #5e3a9a; }
 .module.english h2 { color: #0b6467; }
+.module.hanzi h2 { color: #74501a; }
+.module.science h2 { color: #3b6b1c; }
+.module.social h2 { color: #923459; }
 
 /* 截圖 */
 .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
