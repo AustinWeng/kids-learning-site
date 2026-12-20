@@ -58,7 +58,7 @@ img { max-width: 100%; height: auto; }
 .hero-inner { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; }
 .brand { display: flex; align-items: center; gap: 16px; }
 .brand img { width: 76px; height: 76px; border-radius: 18px; border: 3px solid var(--outline); flex: none; background: #fff; }
-.brand h1 { margin: 0; font-size: 30px; line-height: 1.25; font-weight: 900; letter-spacing: .04em; }
+.brand h1 { word-break: keep-all; overflow-wrap: anywhere; margin: 0; font-size: 30px; line-height: 1.25; font-weight: 900; letter-spacing: .04em; }
 .brand p { margin: 4px 0 0; color: var(--ink-soft); font-size: 16px; line-height: 1.5; }
 
 /* 導覽：貼紙膠囊 */
@@ -96,6 +96,33 @@ p, li { margin: 6px 0; }
 ul { padding-left: 1.3em; margin: 6px 0; }
 a { color: #2c5f9e; }
 .summary { background: var(--sunny); font-size: 18px; }
+/* 版本介紹沿用遊戲實景，窄螢幕先顯示文字。 */
+.feature { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; }
+.preview { display: block; width: 100%; border: 3px solid var(--outline); border-radius: 16px; }
+.feature h2 { font-size: 24px; text-wrap: balance; }
+.edition {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 1px 12px;
+  border: 2px solid var(--outline);
+  border-radius: 18px;
+  background: var(--card);
+  font-size: 15px;
+  font-weight: 800;
+}
+.release { margin: 12px 0 0; font-size: 15px; line-height: 1.65; }
+.release a { color: inherit; white-space: nowrap; font-weight: 700; }
+.guides { display: flex; flex-wrap: wrap; gap: 0 14px; margin-bottom: 0; font-weight: 700; }
+.guides a { padding: 5px 0; }
+.curriculum { padding: 6px 4px 14px; }
+.curriculum h2 { text-wrap: balance; }
+@media (max-width: 740px) {
+  .feature { grid-template-columns: minmax(0, 1fr); gap: 14px; font-size: 16px; }
+  .wallet .preview { order: 1; }
+  .feature h2 { font-size: 21px; }
+  .edition { margin-bottom: 8px; }
+}
+
 .muted { color: var(--ink-soft); font-size: 15px; }
 code, .addr { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .95em; word-break: break-all; }
 
@@ -143,11 +170,20 @@ footer a { color: #fff; }
 
 @media (max-width: 600px) {
   body { font-size: 16px; }
-  .hero { padding: 20px 16px 48px; }
+  .hero { padding: 20px 16px 60px; }
   .hero .sun, .hero .cloud { display: none; }   /* 窄螢幕不放，避免壓到標題 */
   .brand img { width: 60px; height: 60px; border-radius: 14px; }
   .brand h1 { font-size: 24px; }
   .brand p { font-size: 14px; }
+  nav.pages { gap: 8px; }
+  nav.pages a { padding: 8px 10px; font-size: 14px; line-height: 1.6; text-align: center; flex: auto; }
   section { padding: 16px 16px; border-radius: 18px; }
   .modules, .shots { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 359px) {
+  .brand { gap: 12px; }
+  .brand h1 { font-size: 21px; }
+  nav.pages { gap: 5px; }
+  nav.pages a { padding: 9px 4px; font-size: 13px; }
 }
