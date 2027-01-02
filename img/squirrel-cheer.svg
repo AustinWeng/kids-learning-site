@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <!-- 松鼠「果果」：答對了，雙手高舉歡呼 -->
+
+  <!-- 大尾巴（身後，觀眾左側） -->
+  <path d="M 117 206 C 79 224, 25 202, 19 152 C 13 102, 35 48, 75 48 C 101 48, 107 80, 95 96 C 103 116, 113 136, 113 166 C 113 186, 115 200, 117 206 Z" fill="#E08A3C"/>
+  <path d="M 117 206 C 79 224, 25 202, 19 152 C 29 192, 69 212, 117 206 Z" fill="#C06F28"/>
+  <path d="M 33 106 C 37 86, 47 70, 59 63" fill="none" stroke="#F4B56A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 43 148 C 33 114, 43 86, 57 84 C 69 84, 69 100, 59 100" fill="none" stroke="#C06F28" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 117 206 C 79 224, 25 202, 19 152 C 13 102, 35 48, 75 48 C 101 48, 107 80, 95 96 C 103 116, 113 136, 113 166 C 113 186, 115 200, 117 206 Z" fill="none" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 耳朵（頭後） -->
+  <path d="M 87 52 C 81 36, 85 18, 97 12 C 107 20, 113 34, 111 46 Z" fill="#E08A3C" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 94 44 C 91 36, 92 28, 97 23 C 102 29, 104 36, 104 42 Z" fill="#F7B9A0"/>
+  <path d="M 183 52 C 189 36, 185 18, 173 12 C 163 20, 157 34, 159 46 Z" fill="#E08A3C" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 176 44 C 179 36, 178 28, 173 23 C 168 29, 166 36, 166 42 Z" fill="#F7B9A0"/>
+
+  <!-- 高舉的雙手 -->
+  <path d="M 163 150 C 179 144, 195 118, 199 90 C 201 78, 217 80, 217 92 C 215 124, 197 156, 171 166 Z" fill="#E08A3C" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 107 150 C 91 144, 75 118, 71 90 C 69 78, 53 80, 53 92 C 55 124, 73 156, 99 166 Z" fill="#E08A3C" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 身體 -->
+  <ellipse cx="135" cy="170" rx="40" ry="42" fill="#E08A3C"/>
+  <path d="M 174.4 162.7 C 177.1 178.8, 170.7 195, 157.9 204.4 C 145.2 213.8, 128.5 214.5, 115 206.4 Q 161.2 209.3, 174.4 162.7 Z" fill="#C06F28"/>
+  <ellipse cx="135" cy="180" rx="24" ry="27" fill="#FBE3B5"/>
+  <ellipse cx="135" cy="170" rx="40" ry="42" fill="none" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 腳 -->
+  <ellipse cx="119" cy="217.5" rx="11.5" ry="8" fill="#E08A3C" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 115 220 L 115 225 M 123 220 L 123 225" fill="none" stroke="#4A342A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="151" cy="217.5" rx="11.5" ry="8" fill="#E08A3C" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 147 220 L 147 225 M 155 220 L 155 225" fill="none" stroke="#4A342A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 頭 -->
+  <ellipse cx="135" cy="84" rx="60" ry="54" fill="#E08A3C"/>
+  <path d="M 189.4 61.2 C 200 81.8, 195.3 106.1, 177.4 122.2 C 159.6 138.2, 132.5 142.5, 109.6 132.9 Q 190.5 133.9, 189.4 61.2 Z" fill="#C06F28"/>
+  <path d="M 77 98 C 84.1 121.6, 107.8 138, 135 138 C 162.2 138, 185.9 121.6, 193 98 C 175 88, 155 96, 135 96 C 115 96, 95 88, 77 98 Z" fill="#FFF4E0"/>
+  <path d="M 193 98 C 188.4 113.4, 176.4 126.2, 160.4 132.9 C 144.3 139.7, 125.7 139.7, 109.6 132.9 Q 164.6 131, 181.7 97.8 L 186 95.6 Z" fill="#FBE3B5"/>
+  <path d="M 91 66 C 95 54, 105 46, 115 43" fill="none" stroke="#F4B56A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="135" cy="84" rx="60" ry="54" fill="none" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 圍巾 -->
+  <path d="M 153 150 L 171 146 L 177 178 L 159 182 Z" fill="#3B78C4" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 158 173 L 175 169" fill="none" stroke="#8DB6E8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 91 128 C 105 138, 165 138, 179 128 C 185 132, 185 142, 179 146 C 163 162, 107 162, 91 146 C 85 142, 85 132, 91 128 Z" fill="#3B78C4"/>
+  <path d="M 91 146 C 107 162, 163 162, 179 146 C 163 155, 107 155, 91 146 Z" fill="#2C5F9E"/>
+  <path d="M 91 128 C 105 138, 165 138, 179 128 C 185 132, 185 142, 179 146 C 163 162, 107 162, 91 146 C 85 142, 85 132, 91 128 Z" fill="none" stroke="#4A342A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 鼻子與嘴 -->
+  <path d="M 124 105 C 124 125, 146 125, 146 105 Z" fill="#9C3328" stroke="#4A342A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="135" cy="116" rx="5" ry="3" fill="#FF8A7A"/>
+  <ellipse cx="135" cy="100" rx="5.5" ry="4" fill="#4A342A"/>
+
+  <!-- 眼睛與腮紅 -->
+  <path d="M 98 85 Q 107 70, 116 85" fill="none" stroke="#4A342A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 154 85 Q 163 70, 172 85" fill="none" stroke="#4A342A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="99" cy="108" rx="7.5" ry="6.5" fill="#FF9E8E"/>
+  <ellipse cx="171" cy="108" rx="7.5" ry="6.5" fill="#FF9E8E"/>
+
+  <!-- 歡呼的小星星 -->
+  <path d="M 49 26.5 L 51.8 32.1 L 58 33.1 L 53.6 37.5 L 54.6 43.7 L 49 40.8 L 43.4 43.7 L 44.4 37.5 L 40 33.1 L 46.2 32.1 Z" fill="#4A342A" stroke="#4A342A" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 49 26.5 L 51.8 32.1 L 58 33.1 L 53.6 37.5 L 54.6 43.7 L 49 40.8 L 43.4 43.7 L 44.4 37.5 L 40 33.1 L 46.2 32.1 Z" fill="#F9BF23" stroke="#F9BF23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 211 26.5 L 213.8 32.1 L 220 33.1 L 215.6 37.5 L 216.6 43.7 L 211 40.8 L 205.4 43.7 L 206.4 37.5 L 202 33.1 L 208.2 32.1 Z" fill="#4A342A" stroke="#4A342A" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 211 26.5 L 213.8 32.1 L 220 33.1 L 215.6 37.5 L 216.6 43.7 L 211 40.8 L 205.4 43.7 L 206.4 37.5 L 202 33.1 L 208.2 32.1 Z" fill="#F9BF23" stroke="#F9BF23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
